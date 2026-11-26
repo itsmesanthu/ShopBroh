@@ -1481,3 +1481,228 @@ html {
         gap: 10px;
     }
 }
+
+/* =================================
+   BEST SELLERS PAGE
+================================= */
+
+.best-sellers-banner {
+    background: linear-gradient(120deg, #7650d5, #a58ae9);
+    color: white;
+    padding: 40px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.best-sellers-label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.best-sellers-banner h1 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.best-sellers-banner p {
+    color: #f0eaff;
+    margin-bottom: 25px;
+}
+
+.best-sellers-banner a {
+    display: inline-block;
+    background: white;
+    color: #7650d5;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.best-sellers-emoji {
+    font-size: 100px;
+}
+
+.best-sellers-section {
+    margin-bottom: 40px;
+}
+
+/* Top 3 Seller Cards */
+
+.top-seller-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.top-seller-card {
+    position: relative;
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.seller-rank {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #7650d5;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.seller-image {
+    height: 150px;
+    background: #f1edfc;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.top-seller-card h3 {
+    margin-bottom: 10px;
+}
+
+.top-seller-card p {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.top-seller-card a {
+    display: block;
+    background: #7650d5;
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* More Seller Products */
+
+.more-sellers {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.seller-product {
+    background: white;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.seller-product-image {
+    height: 140px;
+    background: #f1edfc;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.seller-tag {
+    display: inline-block;
+    background: #eee8ff;
+    color: #7650d5;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.seller-product h3 {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+.seller-product p {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.seller-product a {
+    display: block;
+    background: #7650d5;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* Bottom Banner */
+
+.seller-bottom-banner {
+    background: #f0ebff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.seller-bottom-banner h2 {
+    color: #7650d5;
+    margin-bottom: 10px;
+}
+
+.seller-bottom-banner p {
+    color: #777;
+    margin-bottom: 18px;
+}
+
+.seller-bottom-banner a {
+    display: inline-block;
+    background: #7650d5;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .top-seller-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .more-sellers {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .best-sellers-banner {
+        padding: 25px;
+    }
+
+    .best-sellers-banner h1 {
+        font-size: 27px;
+    }
+
+    .best-sellers-emoji {
+        font-size: 55px;
+    }
+
+    .top-seller-cards,
+    .more-sellers {
+        grid-template-columns: 1fr;
+    }
+}
